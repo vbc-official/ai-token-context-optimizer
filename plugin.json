@@ -1,0 +1,20 @@
+{
+  "name": "ai-token-context-optimizer",
+  "version": "1.0.0",
+  "description": "Save 45-65% AI prompt tokens with TOON encoding, prompt slimming, and .aiignore packing. | Tiết kiệm 45-65% token AI bằng mã hóa TOON, tối ưu prompt và .aiignore.",
+  "author": "vbc-official",
+  "license": "MIT",
+  "repository": "https://github.com/vbc-official/ai-token-context-optimizer",
+  "keywords": [
+    "ai-tokens",
+    "context-optimization",
+    "toon-format",
+    "prompt-slimming",
+    "aiignore",
+    "llm-efficiency",
+    "vietnamese-nlp"
+  ],
+  "skills": [
+    "./skills/ai-token-context-optimizer"
+  ]
+}

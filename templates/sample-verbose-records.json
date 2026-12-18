@@ -1,0 +1,102 @@
+[
+  {
+    "id": "usr_001",
+    "full_name": "Nguyen Minh Anh",
+    "email": "minh.anh@example.com",
+    "role": "admin",
+    "plan": "enterprise",
+    "monthly_tokens": 1250000,
+    "active": true,
+    "tags": ["vi", "en", "api"]
+  },
+  {
+    "id": "usr_002",
+    "full_name": "Tran Quoc Bao",
+    "email": "quoc.bao@example.com",
+    "role": "developer",
+    "plan": "pro",
+    "monthly_tokens": 480000,
+    "active": true,
+    "tags": ["python", "ts"]
+  },
+  {
+    "id": "usr_003",
+    "full_name": "Le Thu Ha",
+    "email": "thu.ha@example.com",
+    "role": "analyst",
+    "plan": "pro",
+    "monthly_tokens": 310000,
+    "active": true,
+    "tags": ["sql", "bi"]
+  },
+  {
+    "id": "usr_004",
+    "full_name": "Pham Duc Huy",
+    "email": "duc.huy@example.com",
+    "role": "developer",
+    "plan": "free",
+    "monthly_tokens": 45000,
+    "active": false,
+    "tags": ["node"]
+  },
+  {
+    "id": "usr_005",
+    "full_name": "Hoang Gia Linh",
+    "email": "gia.linh@example.com",
+    "role": "reviewer",
+    "plan": "pro",
+    "monthly_tokens": 275000,
+    "active": true,
+    "tags": ["qa", "docs"]
+  },
+  {
+    "id": "usr_006",
+    "full_name": "Vo Thanh Tung",
+    "email": "thanh.tung@example.com",
+    "role": "developer",
+    "plan": "enterprise",
+    "monthly_tokens": 980000,
+    "active": true,
+    "tags": ["go", "k8s"]
+  },
+  {
+    "id": "usr_007",
+    "full_name": "Dang Ngoc Mai",
+    "email": "ngoc.mai@example.com",
+    "role": "product",
+    "plan": "pro",
+    "monthly_tokens": 190000,
+    "active": true,
+    "tags": ["seo", "vi"]
+  },
+  {
+    "id": "usr_008",
+    "full_name": "Bui Xuan Khoa",
+    "email": "xuan.khoa@example.com",
+    "role": "developer",
+    "plan": "free",
+    "monthly_tokens": 32000,
+    "active": false,
+    "tags": ["rust"]
+  },
+  {
+    "id": "usr_009",
+    "full_name": "Doan Hai Yen",
+    "email": "hai.yen@example.com",
+    "role": "admin",
+    "plan": "enterprise",
+    "monthly_tokens": 1540000,
+    "active": true,
+    "tags": ["sec", "ops"]
+  },
+  {
+    "id": "usr_010",
+    "full_name": "Ngo Viet Hoang",
+    "email": "viet.hoang@example.com",
+    "role": "developer",
+    "plan": "pro",
+    "monthly_tokens": 610000,
+    "active": true,
+    "tags": ["llm", "rag"]
+  }
+]
